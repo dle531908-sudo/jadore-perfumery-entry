@@ -1,4 +1,4 @@
-"""Entrypoint for the J'adore inspired perfumery bounty. Writes the recipe to entry.txt."""
+"""Entrypoint for the Jadore perfumery bounty. Writes the recipe to entry.txt."""
 
 from pathlib import Path
 import os
